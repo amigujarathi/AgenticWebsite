@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ServiceNow Agentic AI — The Story</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slide-counter" id="slideCounter">1 / 12</div>
+    <button class="nav-arrow nav-prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+    <button class="nav-arrow nav-next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+    <div class="slide-dots" id="slideDots"></div>
+
+    <!-- SLIDE 1: TITLE -->
+    <section class="slide" data-slide="1">
+        <div class="slide-inner full-split">
+            <div class="fs-left">
+                <p class="kicker">A ServiceNow Story</p>
+                <h1 class="title-huge">The Rise of<br><span class="green">Agentic AI</span></h1>
+                <p class="subtitle">How an overwhelmed support agent found a smarter way to work — guided by a Solution Architect who saw the future.</p>
+                <div class="cast">
+                    <div class="cast-member"><img src="assets/Architect.png" class="cast-img" alt="Amit"><div><strong>Amit</strong><span>Solution Architect</span></div></div>
+                    <div class="cast-member"><img src="assets/Agent.png" class="cast-img" alt="Agent"><div><strong>Support Agent</strong><span>IT Service Desk</span></div></div>
+                </div>
+            </div>
+            <div class="fs-right hero-visual">
+                <img src="assets/Architect.png" alt="Amit" class="hero-char architect-float">
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 2: THE STRUGGLE -->
+    <section class="slide" data-slide="2">
+        <div class="slide-inner full-split">
+            <div class="fs-left">
+                <p class="scene-tag"><i class="fas fa-film"></i> Scene 1 — The Struggle</p>
+                <h2>The <span class="red">Daily Nightmare</span></h2>
+                <div class="speech"><img src="assets/Agent.png" class="speech-char" alt="Agent"><div class="speech-bubble red-bubble"><p>"Every morning, vague tickets flood in. <em>'Email not working.'</em> No category. No CI. No assignment group. I figure it all out manually — every single time."</p></div></div>
+                <div class="pain-grid">
+                    <div class="pain"><i class="fas fa-search"></i><div><strong>Manual Analysis</strong><p>Deep-dive into description, short description & worknotes</p></div></div>
+                    <div class="pain"><i class="fas fa-tags"></i><div><strong>Manual Classification</strong><p>Figure out Category, CI, and Assignment Group</p></div></div>
+                    <div class="pain"><i class="fas fa-exchange-alt"></i><div><strong>Ticket Ping-Pong</strong><p>Wrong group? Bounce. Wrong CI? Bounce again. MTTR skyrockets.</p></div></div>
+                    <div class="pain"><i class="fas fa-file-alt"></i><div><strong>KB Documentation</strong><p>After hours of triage, write a Knowledge Base article — manually.</p></div></div>
+                </div>
+            </div>
+            <div class="fs-right char-showcase">
+                <img src="assets/Agent.png" alt="Tired Agent" class="showcase-char agent-sway">
+                <div class="speech-bubble-float red-bubble"><p>"I spend more time <strong>routing tickets</strong> than <strong>solving problems</strong>..."</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 3: STAKES -->
+    <section class="slide" data-slide="3">
+        <div class="slide-inner full-center">
+            <p class="scene-tag"><i class="fas fa-film"></i> Scene 2 — The Stakes</p>
+            <h2>The World is Moving to <span class="purple">Agentic AI</span></h2>
+            <div class="quote-block">
+                <i class="fas fa-quote-left"></i>
+                <blockquote>By 2028, at least <span class="big-num">15%</span> of routine decisions will be made autonomously by agentic AI, up from <span class="big-num">0%</span> in 2024.</blockquote>
+                <cite>— Gartner, Top Strategic Technology Trends for 2025</cite>
+            </div>
+            <div class="stats-bar">
+                <div class="sbar"><div class="sbar-num">82%</div><div class="sbar-fill" style="--w:82%"></div><p>enterprises plan AI agents in 1-3 years <small>Deloitte</small></p></div>
+                <div class="sbar"><div class="sbar-num">$47B</div><div class="sbar-fill purple-fill" style="--w:70%"></div><p>projected AI agent market by 2030 <small>MarketsAndMarkets</small></p></div>
+                <div class="sbar"><div class="sbar-num">65%</div><div class="sbar-fill blue-fill" style="--w:65%"></div><p>dev work AI-augmented by 2027 <small>McKinsey</small></p></div>
+                <div class="sbar"><div class="sbar-num">10x</div><div class="sbar-fill gold-fill" style="--w:90%"></div><p>faster resolution with AI-driven triage <small>ServiceNow</small></p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 4: ENTER AMIT -->
+    <section class="slide" data-slide="4">
+        <div class="slide-inner full-split">
+            <div class="fs-left">
+                <p class="scene-tag"><i class="fas fa-film"></i> Scene 3 — The Guide Appears</p>
+                <h2>Enter <span class="green">Amit</span></h2>
+                <div class="convo">
+                    <div class="speech sm"><img src="assets/Architect.png" class="speech-char" alt="Amit"><div class="speech-bubble green-bubble"><p>"Hey, I noticed you've been swamped. What if I told you there's a way to make the platform do all that triage <em>for you</em>?"</p></div></div>
+                    <div class="speech sm right"><div class="speech-bubble blue-bubble"><p>"You mean like a chatbot? We tried that..."</p></div><img src="assets/Agent.png" class="speech-char" alt="Agent"></div>
+                    <div class="speech sm"><img src="assets/Architect.png" class="speech-char" alt="Amit"><div class="speech-bubble green-bubble"><p>"No — this is <strong>Agentic AI</strong>. These aren't chatbots. They can <em>reason, plan, and execute</em> real actions inside ServiceNow."</p></div></div>
+                </div>
+            </div>
+            <div class="fs-right char-showcase">
+                <img src="assets/Architect.png" alt="Amit" class="showcase-char architect-float">
+                <div class="speech-bubble-float green-bubble"><p>"Let me show you<br>the future."</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 5: WHAT MAKES AGENTIC AI DIFFERENT -->
+    <section class="slide" data-slide="5">
+        <div class="slide-inner full-split">
+            <div class="fs-left">
+                <p class="scene-tag"><i class="fas fa-film"></i> Scene 4 — The Difference</p>
+                <h2>Chatbot vs <span class="green">Agentic AI</span></h2>
+                <div class="speech sm"><img src="assets/Architect.png" class="speech-char" alt="Amit"><div class="speech-bubble green-bubble"><p>"Here's the fundamental difference. A chatbot <em>responds</em>. An AI Agent <em>acts</em>."</p></div></div>
+            </div>
+            <div class="fs-right">
+                <div class="compare-grid">
+                    <div class="compare-col col-old">
+                        <h4><i class="fas fa-comment-dots"></i> Traditional Chatbot</h4>
+                        <div class="compare-item"><i class="fas fa-times"></i><span>Responds to keywords</span></div>
+                        <div class="compare-item"><i class="fas fa-times"></i><span>Single-turn interactions</span></div>
+                        <div class="compare-item"><i class="fas fa-times"></i><span>Regurgitates KB articles</span></div>
+                        <div class="compare-item"><i class="fas fa-times"></i><span>No real action execution</span></div>
+                        <div class="compare-item"><i class="fas fa-times"></i><span>Cannot learn or plan</span></div>
+                    </div>
+                    <div class="compare-col col-new">
+                        <h4><i class="fas fa-robot"></i> Agentic AI</h4>
+                        <div class="compare-item"><i class="fas fa-check"></i><span>Understands full context</span></div>
+                        <div class="compare-item"><i class="fas fa-check"></i><span>Multi-step reasoning</span></div>
+                        <div class="compare-item"><i class="fas fa-check"></i><span>Executes real workflows</span></div>
+                        <div class="compare-item"><i class="fas fa-check"></i><span>GlideRecord, REST, sub-flows</span></div>
+                        <div class="compare-item"><i class="fas fa-check"></i><span>Plans and delegates tasks</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 6: CUSTOM AI AGENT ECOSYSTEM -->
+    <section class="slide" data-slide="6">
+        <div class="slide-inner full-center">
+            <p class="scene-tag"><i class="fas fa-film"></i> Scene 5 — The Big Picture</p>
+            <h2>The <span class="green">AI Agent</span> Ecosystem</h2>
+            <div class="speech sm inline-speech"><img src="assets/Architect.png" class="speech-char" alt="Amit"><div class="speech-bubble green-bubble"><p>"This is how the AI Agent ecosystem works — from Goal to Orchestrator to Agents to Tools."</p></div></div>
+            
+            <div class="custom-ecosystem">
+                <div class="eco-node" id="ecoNode1">
+                    <div class="eco-circle eco-blue"><i class="fas fa-bullseye"></i></div>
+                    <h4>Goal</h4>
+                    <p>The objective</p>
+                </div>
+                <div class="eco-line"><div class="eco-line-fill" id="ecoLine1"></div></div>
+                <div class="eco-node" id="ecoNode2">
+                    <div class="eco-circle eco-purple"><i class="fas fa-sitemap"></i></div>
+                    <h4>Orchestrator</h4>
+                    <p>Plans & Delegates</p>
+                </div>
+                <div class="eco-line"><div class="eco-line-fill" id="ecoLine2"></div></div>
+                <div class="eco-node" id="ecoNode3">
+                    <div class="eco-circle eco-green"><i class="fas fa-robot"></i></div>
+                    <h4>Agents</h4>
+                    <p>Specialized Workers</p>
+                </div>
+                <div class="eco-line"><div class="eco-line-fill" id="ecoLine3"></div></div>
+                <div class="eco-node" id="ecoNode4">
+                    <div class="eco-circle eco-gold"><i class="fas fa-toolbox"></i></div>
+                    <h4>Tools</h4>
+                    <p>MCP & Actions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 7: FRAMEWORK DEEP DIVE -->
+    <section class="slide" data-slide="7">
+        <div class="slide-inner full-split">
+            <div class="fs-left fw-image-full">
+                <img src="assets/screenshot1.png" alt="Agentic Workflow" class="fw-main-img">
+            </div>
+            <div class="fs-right">
+                <p class="scene-tag"><i class="fas fa-film"></i> Scene 6 — The Blueprint</p>
+                <h2>How It's <span class="blue">Structured</span></h2>
+                <div class="speech sm"><img src="assets/Architect.png" class="speech-char" alt="Amit"><div class="speech-bubble green-bubble"><p>"Think of it like ordering food via Swiggy. <strong>You</strong> are the Prompt. <strong>Swiggy app</strong> is the Orchestrator. <strong>Restaurants</strong> are the Agents. <strong>Kitchens & ingredients</strong> are the Tools."</p></div></div>
+                <div class="fw-list">
+                    <div class="fw-item"><span class="ftag ftag-g">WHY</span><h4>Agentic Workflow</h4><p>The business problem — Prompt in, Response out</p></div>
+                    <div class="fw-item"><span class="ftag ftag-b">HOW</span><h4>AI Agent Orchestrator</h4><p>Plans, decomposes, delegates to specialist agents</p></div>
+                    <div class="fw-item"><span class="ftag ftag-p">WHO</span><h4>AI Agents + A2A</h4><p>Virtual workers using workflow, skill, script, KB</p></div>
+                    <div class="fw-item"><span class="ftag ftag-c">WHAT</span><h4>Tools + MCP</h4><p>Skills, Workflows, Information via Model Context Protocol</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 8: FOUNDATION -->
+    <section class="slide" data-slide="8">
+        <div class="slide-inner full-split">
+            <div class="fs-left">
+                <p class="scene-tag"><i class="fas fa-film"></i> Scene 7 — The Foundation</p>
+                <h2>Data Quality is <span class="gold">Everything</span></h2>
+                <div class="speech sm"><img src="assets/Architect.png" class="speech-char" alt="Amit"><div class="speech-bubble green-bubble"><p>"Before we build anything — the AI is only as good as the data. <strong>Garbage In = Garbage Out.</strong> With clean CMDB and structured KB — <strong>Gold In = Diamonds Out.</strong>"</p></div></div>
+                <div class="foundation-pillars">
+                    <div class="fp"><i class="fas fa-database"></i><strong>Workflow Data Fabric</strong></div>
+                    <div class="fp"><i class="fas fa-project-diagram"></i><strong>Knowledge Graph</strong></div>
+                    <div class="fp"><i class="fas fa-server"></i><strong>RaptorDB</strong></div>
+                </div>
+            </div>
+            <div class="fs-right">
+                <div class="foundation-visual">
+                    <div class="fv bad-fv"><div class="fv-icon"><i class="fas fa-trash"></i></div><h4>Garbage In</h4><p>Messy CMDB, outdated KB, no structure</p><div class="fv-arrow-down"><i class="fas fa-arrow-down"></i></div><div class="fv-result red">Garbage Out</div></div>
+                    <div class="fv-transform"><i class="fas fa-bolt"></i></div>
+                    <div class="fv good-fv"><div class="fv-icon gold-icon"><i class="fas fa-gem"></i></div><h4>Gold In</h4><p>Clean data, structured workflows, rich KB</p><div class="fv-arrow-down"><i class="fas fa-arrow-down"></i></div><div class="fv-result purple">Diamonds Out</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 9: USE CASE OVERVIEW -->
+    <section class="slide" data-slide="9">
+        <div class="slide-inner full-split">
+            <div class="fs-left">
+                <p class="scene-tag"><i class="fas fa-film"></i> Scene 8 — The Mission</p>
+                <h2>Use Case: <span class="cyan">Supervised AI Resolution</span></h2>
+                <div class="speech sm"><img src="assets/Architect.png" class="speech-char" alt="Amit"><div class="speech-bubble green-bubble"><p>"Let's upgrade that old process. We're adding <strong>Human-in-the-Loop</strong> supervision and bulletproof failsafes. The AI does the heavy lifting, but YOU stay in control."</p></div></div>
+                <div class="uc-cards">
+                    <div class="uc"><div class="uc-icon"><i class="fas fa-shield-check"></i></div><h4>Guaranteed Auto-Triage</h4><p>AI suggests Cat/CI/Service. Failsafe default: <em>Inquiry / Email / Access</em>. No blank fields ever.</p></div>
+                    <div class="uc"><div class="uc-icon"><i class="fas fa-search-globe"></i></div><h4>Smart Knowledge Retrieval</h4><p>Searches Internal KB first. If nothing is found, performs a supervised <strong>External Web Search</strong>.</p></div>
+                    <div class="uc"><div class="uc-icon"><i class="fas fa-user-check"></i></div><h4>Supervisor Validation</h4><p>Supervisor confirms classification, work notes updates, and the final KB generation at every step.</p></div>
+                </div>
+            </div>
+            <div class="fs-right char-showcase">
+                <img src="assets/Agent.png" alt="Agent" class="showcase-char agent-sway">
+                <div class="speech-bubble-float blue-bubble"><p>"So the AI acts like my ultra-fast junior analyst?"</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 10: DEMO -->
+    <section class="slide" data-slide="10">
+        <div class="slide-inner full-center demo-slide-inner">
+            <p class="scene-tag"><i class="fas fa-film"></i> Scene 9 — The Live Demo</p>
+            <h2>The <span class="green">10-Step</span> Execution</h2>
+            <div class="demo-scroll-container">
+                <div class="demo-flow-vertical">
+                    
+                    <div class="df-v">
+                        <div class="df-marker-v">1</div>
+                        <div class="df-content-v"><h4>Incident Triggered</h4><p>New incident arrives: <code>"Email not working for multiple users"</code></p></div>
+                    </div>
+                    
+                    <div class="df-v">
+                        <div class="df-marker-v green-m">2</div>
+                        <div class="df-content-v gcard"><h4>AI Analysis & Auto-Triage</h4><p>Analyzes description for Cat/Subcat/CI. Applies strict defaults (Inquiry/Email/Access) if no precise match found to ensure zero blank fields.</p></div>
+                    </div>
+                    
+                    <div class="df-v">
+                        <div class="df-marker-v purple-m">3</div>
+                        <div class="df-content-v pcard"><h4><i class="fas fa-user-check"></i> Supervisor Confirmation</h4><p>AI presents classification. Supervisor approves. State moves to "In Progress".</p></div>
+                    </div>
+
+                    <div class="df-v">
+                        <div class="df-marker-v">4</div>
+                        <div class="df-content-v"><h4>Knowledge Search (Internal)</h4><p>AI searches internal KB. If no article is found, it automatically skips confirmation and notifies the agent.</p></div>
+                    </div>
+
+                    <div class="df-v">
+                        <div class="df-marker-v blue-m">5</div>
+                        <div class="df-content-v bcard"><h4><i class="fas fa-globe"></i> External Web Search</h4><p>With no internal KB, AI performs a supervised external web search for relevant troubleshooting steps.</p></div>
+                    </div>
+
+                    <div class="df-v">
+                        <div class="df-marker-v">6</div>
+                        <div class="df-content-v"><h4>Enrich Work Notes</h4><p>AI comprehensively updates work notes with internal/external findings, troubleshooting procedures, and insights.</p></div>
+                    </div>
+
+                    <div class="df-v">
+                        <div class="df-marker-v purple-m">7</div>
+                        <div class="df-content-v pcard"><h4><i class="fas fa-user-check"></i> Supervisor Review</h4><p>Supervisor confirms the extensive work notes update. AI asks: <em>"Generate a new KB article?"</em></p></div>
+                    </div>
+
+                    <div class="df-v">
+                        <div class="df-marker-v gold-m">8</div>
+                        <div class="df-content-v goldcard"><h4><i class="fas fa-book"></i> Generate Reusable KB</h4><p>If approved, AI writes a detailed, reusable Knowledge Article containing all web search results and technical findings.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 11: BEFORE/AFTER -->
+    <section class="slide" data-slide="11">
+        <div class="slide-inner full-split">
+            <div class="fs-left">
+                <p class="scene-tag"><i class="fas fa-film"></i> Scene 10 — The Impact</p>
+                <h2>Before vs <span class="green">After</span></h2>
+                <div class="ba-grid">
+                    <div class="ba-col ba-before"><h4><i class="fas fa-times-circle"></i> Before</h4>
+                        <div class="ba-item">30 min per ticket triage</div>
+                        <div class="ba-item">Blank fields & wrong assignments</div>
+                        <div class="ba-item">KB articles rarely written</div>
+                        <div class="ba-item">Agent burnout & attrition</div>
+                        <div class="ba-item">Reactive firefighting</div>
+                    </div>
+                    <div class="ba-col ba-after"><h4><i class="fas fa-check-circle"></i> After Agentic AI</h4>
+                        <div class="ba-item">Seconds — human-in-the-loop triage</div>
+                        <div class="ba-item">100% data integrity with failsafes</div>
+                        <div class="ba-item">KB auto-generated with web insights</div>
+                        <div class="ba-item">Agents focus on real problem-solving</div>
+                        <div class="ba-item">Proactive intelligence</div>
+                    </div>
+                </div>
+            </div>
+            <div class="fs-right ba-chars">
+                <div class="ba-char-card"><img src="assets/Agent.png" alt="Agent before" class="ba-char-img"><p class="red">Before: Overwhelmed</p></div>
+                <div class="ba-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="ba-char-card happy"><img src="assets/Architect.png" alt="Agent after" class="ba-char-img"><p class="green">After: Empowered</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 12: FINALE -->
+    <section class="slide" data-slide="12">
+        <div class="slide-inner full-split">
+            <div class="fs-left finale-text">
+                <p class="scene-tag"><i class="fas fa-trophy"></i> The End</p>
+                <div class="finale-icon"><i class="fas fa-gem"></i></div>
+                <h2><span class="red">Garbage In</span> → <span class="gold">Gold In</span> → <span class="purple">Diamonds Out</span></h2>
+                <div class="speech sm"><img src="assets/Architect.png" class="speech-char" alt="Amit"><div class="speech-bubble green-bubble"><p>"The platform doesn't just assist — it <strong>acts</strong>. That's the power of ServiceNow Agentic AI."</p></div></div>
+                <div class="finale-transform">
+                    <div class="ft"><div class="ft-icon icon-red"><i class="fas fa-trash"></i></div><h4>Garbage In</h4></div>
+                    <div class="ft-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="ft"><div class="ft-icon icon-gold"><i class="fas fa-coins"></i></div><h4>Gold In</h4></div>
+                    <div class="ft-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="ft"><div class="ft-icon icon-purple"><i class="fas fa-gem"></i></div><h4>Diamonds Out</h4></div>
+                </div>
+            </div>
+            <div class="fs-right char-showcase finale-chars">
+                <img src="assets/Architect.png" alt="Amit" class="showcase-char architect-float">
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
